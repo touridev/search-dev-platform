@@ -64,10 +64,5 @@ Here are the technologies used in this project.
 
   1.0.0.0
 
-
-  ## Authors
-
-  * **Lucas Siqueira Fernandes** 
-
-  Please follow github and join us!
+  Please follow github and join me!
   Thanks to visiting me and good coding!
