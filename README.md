@@ -1,5 +1,5 @@
 
-![Logo of the project](https://github.com/Lucasdfg07/SearchDev-Platform/blob/master/public/readme_images/logo.png)
+![Logo of the project](https://github.com/touridev/search-dev-platform/blob/master/public/readme_images/logo.png)
 
 
 ## Search Dev
@@ -55,9 +55,9 @@ Here are the technologies used in this project.
 
 
 ## Links
-  - Repository: https://github.com/Lucasdfg07/SearchDev-Platform
+  - Repository: https://github.com/touridev/search-dev-platform
     - In case of sensitive bugs like security vulnerabilities, please contact
-      Lucassiqueiraferandes07@gmail.com directly instead of using issue tracker. We value your effort
+      ftorjob@gmail.com directly instead of using issue tracker. We value your effort
       to improve the security and privacy of this project!
 
   ## Versioning
